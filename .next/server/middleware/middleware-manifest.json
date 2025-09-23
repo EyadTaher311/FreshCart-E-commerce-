@@ -1,0 +1,31 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/e-commerce-final-project_3114db98._.js",
+        "server/edge/chunks/[root-of-the-server]__a853b5d8._.js",
+        "server/edge/chunks/turbopack-e-commerce-final-project_edge-wrapper_6354b58d.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/cart/:path*{(\\\\.json)}?",
+          "originalSource": "/cart/:path*"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "TSQBLq/kDNJVc/xxuXKoAGx6Ewo53n0jMcKikuM8RBA=",
+        "__NEXT_PREVIEW_MODE_ID": "f242a6b89582822c441e3a2c5bdc0e5b",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "677d2c5584b4293ca23d5bb8cb8a7effd22915c6f66ecbb8b4d3f80fd6529f93",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "0834b8185e38115b27fc83b0f5fc6828467ae92f4515759dbdf0c9b31774feca"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}
